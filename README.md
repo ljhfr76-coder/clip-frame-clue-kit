@@ -7,10 +7,14 @@ Zero-upload helper utilities for extracting high-signal search queries from crop
 ## Interactive Identification Tools & Guides
 
 - [ShotClue Home — Zero-Upload Clip Frame & Title Clue Workbench](https://shotclue.com/)
-- [4-Panel Sleuth Evidence Card Maker (PNG Export)](https://shotclue.com/sleuth-card-maker)
+- [30 High-Frequency Short Drama Plot & Renamed Title Finder Hub](https://shotclue.com/find)
+- [Secret Billionaire Hidden Marriage Drama Finder](https://shotclue.com/find/secret-billionaire-hidden-marriage)
+- [Fake Death Regretful Husband Drama Finder](https://shotclue.com/find/fake-death-regretful-husband-drama)
+- [Werewolf Rejected Mate Alpha Drama Finder](https://shotclue.com/find/werewolf-rejected-mate-alpha-drama)
+- [Divorced Heiress Revenge Vertical Drama Finder](https://shotclue.com/find/divorced-heiress-revenge-vertical-drama)
+- [4-Panel Sleuth Evidence Card Maker + Shareable ?c= Links](https://shotclue.com/sleuth-card-maker)
 - [Renamed Short Drama Title Formula Decoder](https://shotclue.com/title-formula-decoder)
 - [Recover Lost TikTok Short Drama Ads Guide](https://shotclue.com/guides/recover-tiktok-short-drama-ad)
-- [Amnesia & Regretful Husband Clue Directory](https://shotclue.com/clues/amnesia-regretful-husband)
 - [Spanish Workbench (Buscador de Dramas Cortos)](https://shotclue.com/es)
 - [Portuguese Workbench (Identificador de Dramas Curtos)](https://shotclue.com/pt)
 
