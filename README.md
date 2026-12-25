@@ -1,26 +1,18 @@
-# Clip Frame Clue & Title Normalization Kit
+# clip-frame-clue-kit
 
-Zero-upload helper utilities for extracting high-signal search queries from cropped vertical social ads, translated title formulas, and visual UI fingerprints.
+Zero-dependency ESM helpers for extracting high-signal tokens from translated or ad-renamed vertical video captions and generating exact Boolean reverse-search queries.
 
-**Live Client-Side Frame Extractor & OCR Workbench:** [ShotClue.com](https://shotclue.com/)
+- **Interactive Query Sandbox**: https://ljhfr76-coder.github.io/clip-frame-clue-kit/
+- **Full Browser-Local Workbench**: [ShotClue](https://shotclue.com/) · [30 Viral Ad Plot Finders](https://shotclue.com/find) · [Title Formula Decoder](https://shotclue.com/title-formula-decoder)
 
-## Interactive Identification Tools & Guides
+## Quick Start (ESM / jsDelivr)
 
-- [ShotClue Home — Zero-Upload Clip Frame & Title Clue Workbench](https://shotclue.com/)
-- [30 High-Frequency Short Drama Plot & Renamed Title Finder Hub](https://shotclue.com/find)
-- [Secret Billionaire Hidden Marriage Drama Finder](https://shotclue.com/find/secret-billionaire-hidden-marriage)
-- [Fake Death Regretful Husband Drama Finder](https://shotclue.com/find/fake-death-regretful-husband-drama)
-- [Werewolf Rejected Mate Alpha Drama Finder](https://shotclue.com/find/werewolf-rejected-mate-alpha-drama)
-- [Divorced Heiress Revenge Vertical Drama Finder](https://shotclue.com/find/divorced-heiress-revenge-vertical-drama)
-- [4-Panel Sleuth Evidence Card Maker + Shareable ?c= Links](https://shotclue.com/sleuth-card-maker)
-- [Renamed Short Drama Title Formula Decoder](https://shotclue.com/title-formula-decoder)
-- [Recover Lost TikTok Short Drama Ads Guide](https://shotclue.com/guides/recover-tiktok-short-drama-ad)
-- [Spanish Workbench (Buscador de Dramas Cortos)](https://shotclue.com/es)
-- [Portuguese Workbench (Identificador de Dramas Curtos)](https://shotclue.com/pt)
+```js
+import { extractClueTokens, buildBooleanSearchQuery } from "https://cdn.jsdelivr.net/gh/ljhfr76-coder/clip-frame-clue-kit@v1.0.0/src/normalize-title.mjs";
 
-## Companion Vertical Media Utilities
-
-- [ShortDramaMap — Episode Unlock Cost & 9:16 Safe-Zone Specs](https://shortdramamap.com/)
+const tokens = extractClueTokens("After the Divorce, My Secret Billionaire Husband Regretted Everything");
+console.log(buildBooleanSearchQuery(tokens));
+```
 
 ## License
 
