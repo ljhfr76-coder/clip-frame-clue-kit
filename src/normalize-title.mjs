@@ -2,7 +2,10 @@
  * Normalize translated or ad-renamed vertical clip titles into high-signal search tokens.
  * Reference workbench: https://shotclue.com/title-formula-decoder
  */
-const STOP_WORDS = new Set(["the", "a", "an", "of", "in", "to", "for", "my", "his", "her", "after", "when", "with"]);
+const STOP_WORDS = new Set([
+  "the", "a", "an", "of", "in", "to", "for", "my", "his", "her",
+  "after", "when", "with", "and", "at", "by", "from", "into", "is", "was",
+]);
 
 export function extractClueTokens(rawTitle) {
   return String(rawTitle || "")
